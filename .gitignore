@@ -1,0 +1,18 @@
+# TriageX output folders (contain sensitive forensic data - never commit)
+TriageX_*/
+*_Report.html
+Cases/
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# Editor
+.vscode/
+.idea/
+*.suo
+
+# Temp
+*.tmp
+~$*
